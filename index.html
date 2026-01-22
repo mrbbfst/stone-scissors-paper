@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гра камінь, ножиці, папір</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <main id="main">
+        <section id="player-cpu">
+            <div id="option-stack-cpu">
+                <div class="option" id="cpu-stone">
+
+                    <img src="images/stone.png">
+
+                </div>
+                <div class="option" id="cpu-scissors">
+
+                    <img src="images/scissors.png">
+
+                </div>
+                <div class="option" id="cpu-paper">
+
+                    <img src="images/paper.png">
+
+                </div>
+            </div>
+        </section>
+        <section id="player-human">
+            <div id="option-stack">
+                <div class="option" id="user-stone">
+                    <img src="images/stone.png">
+                </div>
+                <div class="option" id="user-scissors">
+                    <img src="images/scissors.png">
+                </div>
+                <div class="option" id="user-paper">
+                    <img src="images/paper.png">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal">
+        <span class="modal-span" id="start-button">
+            START
+        </span>
+        <span class="modal-span hide" id="counter">
+            1
+        </span>
+    </div>
+
+    <div class="game-list-container">
+        <div class="game-list-wraper">
+            <div id="game-list" class="game-list hide">
+
+                <div class="game-list-row">
+                    <div class="w50">
+                        CPU
+                    </div>
+                    <div class="w50">
+                        USER
+                    </div>
+                </div>
+
+            </div>
+            <span id="clear-game-history" class="hide">Очистити історію ігор</span>
+        </div>
+        <span class="game-button game-list-button-opened"></span>
+
+    </div>
+    <div class="help-center">
+        <span class="game-button help-center-button"></span>
+    </div>
+    <div class="help-window hide">
+        <span class="game-button help-center-close-button game-button--close hide"></span>
+        <section class="help">
+            <h2>Як грати</h2>
+
+            <p>
+                У цій грі ти граєш у <strong>«Камінь • Ножиці • Папір»</strong> проти комп'ютера.
+                Але будь уважним — комп'ютер може «підгледіти» твій вибір!
+            </p>
+
+            <h3>Правила гри</h3>
+            <ul>
+                <li>Натисни кнопку <strong>Start</strong>, щоб почати раунд.</li>
+                <li>Після старту починається відлік часу.</li>
+                <li>
+                    У тебе є <strong>3.5 секунди</strong>, щоб визначитись зі своїм вибором
+                    (камінь, ножиці або папір).
+                </li>
+                <li>
+                    <strong>Важливо:</strong> якщо ти зробиш вибір протягом перших 3.5 секунд,
+                    комп'ютер побачить його та обере варіант, який виграє у тебе.
+                </li>
+                <li>
+                    Після цього є ще <strong>0.5 секунди</strong>, у які ти можеш зробити вибір
+                    так, щоб комп'ютер не встиг його підгледіти.
+                </li>
+                <li>
+                    Якщо ти встигнеш обрати саме в ці 0.5 секунди — комп'ютер зробить вибір
+                    всліпу, і результат буде чесним.
+                </li>
+            </ul>
+
+            <h3>Історія ігор</h3>
+            <ul>
+                <li>У меню відображається список усіх ігор, які ти зіграв.</li>
+                <li>Ти можеш переглянути результати попередніх раундів.</li>
+                <li>За потреби список можна повністю <strong>очистити</strong>.</li>
+            </ul>
+
+            <p>
+                🎯 <strong>Порада:</strong> не поспішай з вибором! Спробуй зловити правильний момент,
+                щоб переграти комп'ютер.
+            </p>
+        </section>
+
+    </div>
+</body>
+
+</html>
